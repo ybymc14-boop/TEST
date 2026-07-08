@@ -97,7 +97,7 @@ temperature = st.sidebar.slider("Temperature", min_value=0.0, max_value=1.0, val
 # 模式选择：RAG 或 普通聊天
 mode = st.sidebar.selectbox("对话模式", ["RAG 问答", "普通聊天"], index=0)
 
-st.title("🧠 RAG 챗봇  — LYY")
+st.title("🧠 RAG 챗봇  — LLY")
 st.markdown("上传 PDF 或 TXT 文件作为知识源，然后在下方输入问题。")
 
 uploaded_files = st.file_uploader("上传文件 (支持多文件: PDF/TXT)", type=["pdf", "txt"], accept_multiple_files=True)
